@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+
+        <div class="header">
+            <div class="logo">QUIZ<span>MASTER</span></div>
+            <div class="tag">CHALLENGE YOURSELF</div>
+        </div>
+
+        <div class="welcome-screen" id="welcomeScreen">
+            <div class="icon">✦</div>
+            <h1>Test Your <span>Knowledge.</span></h1>
+            <p>Challenge yourself with exciting questions and discover your knowledge level.</p>
+            <div class="quiz-info">
+                <div>📚 10 Questions</div>
+                <div>⏱ 15 Seconds / Question</div>
+            </div>
+            <button class="start-btn" onclick="startQuiz()">
+                Start Quiz <span>→</span>
+            </button>
+        </div>
+
+        <div class="quiz-screen" id="quizScreen" style="display:none;">
+
+            <div class="quiz-top">
+                <span id="questionNumber">QUESTION 01 / 10</span>
+                <div class="timer">⏱ <span id="time">15</span>s</div>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <h2 id="question">Question goes here</h2>
+
+            <div class="options" id="options"></div>
+
+            <div class="quiz-bottom">
+                <span id="answered">Choose your answer</span>
+                <button id="nextBtn" onclick="nextQuestion()" disabled>
+                    Next Question →
+                </button>
+            </div>
+
+        </div>
+
+        <div class="result-screen" id="resultScreen" style="display:none;">
+            <div class="result-icon">🏆</div>
+            <p class="result-label">QUIZ COMPLETED</p>
+            <h1>Your Result</h1>
+            <div class="score-circle">
+                <h2 id="finalScore">0/10</h2>
+                <p>YOUR SCORE</p>
+            </div>
+            <h3 id="resultMessage">Great Job!</h3>
+            <p id="resultDescription">You completed the quiz.</p>
+            <button class="start-btn" onclick="restartQuiz()">
+                Try Again ↻
+            </button>
+        </div>
+
+        <div class="footer">© 2026 QUIZ MASTER | LEARN • PLAY • GROW</div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
